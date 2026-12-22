@@ -4,14 +4,15 @@
 Projet réalisé dans le cadre du TP CN3 pour pratiquer la gestion de versions avec Git et GitHub.
 
 ## Objectifs
-- Créer un dépôt GitHub et suivre l'évolution du projet.
-- Réaliser au moins 5 commits explicites.
-- Fournir un programme fonctionnel et documenté.
+- Mettre en place un dépôt GitHub structuré.
+- Conserver un historique d'au moins 5 commits significatifs.
+- Livrer une version fonctionnelle à la date de remise.
 
 ## Fonctionnalités réalisées
-- Ajout d'une tâche en mémoire.
+- Ajout de tâches en mémoire.
 - Marquage d'une tâche comme terminée.
-- Affichage de la liste des tâches.
+- Affichage de l'état des tâches en console.
+- Scénario de test exécutable dans main.py.
 
 ## Technologies utilisées
 - Python 3
